@@ -1,0 +1,3 @@
+play_df = pd.read_csv('../input/nfl-playing-surface-analytics/PlayList.csv')
+player_df = pd.read_csv('../input/nfl-playing-surface-analytics/PlayerTrackData.csv')
+injury_df = pd.read_csv('../input/nfl-playing-surface-analytics/InjuryRecord.csv')
